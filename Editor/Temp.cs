@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace MADev.Editor.Only
+namespace MADev.EditorOnly
 {
     public class Temp : MonoBehaviour
     {

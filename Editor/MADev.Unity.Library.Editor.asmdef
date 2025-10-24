@@ -1,7 +1,9 @@
 {
     "name": "MADev.Unity.Library.Editor",
-    "rootNamespace": "MADev.Editor.Only",
-    "references": [],
+    "rootNamespace": "MADev.EditorOnly",
+    "references": [
+        "GUID:5105f4b388f39b147937b62fde3c1c50"
+    ],
     "includePlatforms": [
         "Editor"
     ],
