@@ -1,0 +1,16 @@
+{
+    "name": "MADev.Unity.Library.Editor",
+    "rootNamespace": "MADev.Editor.Only",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
